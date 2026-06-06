@@ -1,0 +1,19 @@
+[project]
+name = "chqtools"          # ⚠️ PyPI 全局唯一，已被占要用别的
+version = "0.1.0"
+description = "A small Python toolbox for learning Git and writing tools."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "chq2015", email = "chq20150712@126.com" }
+]
+
+[project.urls]
+Homepage = "https://github.com/chq2015/chqtools"
+
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
